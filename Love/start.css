@@ -1,0 +1,154 @@
+body {
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login {
+    position: relative;
+    width: 260px; /* Reducimos el ancho del formulario */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; /* Reducimos el espacio entre los elementos */
+}
+
+.login h2 {
+    font-size: 1.8em; /* Reducimos un poco el tamaño del título */
+    color: #95fffa;
+    text-align: center;
+}
+
+.login .inputBx {
+    position: relative;
+    width: 100%;
+}
+
+.login .inputBx input {
+    position: relative;
+    width: 100%;
+    padding: 10px 0px; /* Reducimos el padding */
+    background: transparent;
+    border: 2px solid #ffffff;
+    border-radius: 30px; /* Ajustamos el borde para que sea proporcional al tamaño */
+    font-size: 1em; /* Reducimos el tamaño de fuente */
+    color: #ffffff;
+    box-shadow: none;
+    outline: none;
+    text-align: center; /* Para centrar el texto dentro del input */
+}
+
+.login .inputBx input[type="submit"] {
+    width: 100%; /* Aseguramos que sea del mismo ancho que los inputs */
+    padding: 10px 15px; /* Igual que los demás inputs */
+    background: linear-gradient(45deg, #4d44c7, #b06fff);
+    border: none;
+    border-radius: 30px; /* Igual que los demás inputs */
+    font-size: 1em; /* Igual que los demás inputs */
+    cursor: pointer;
+}
+
+.login .inputBx input::placeholder {
+    color: rgba(255, 255, 255, 0.613);
+}
+
+.login .links {
+    position: relative;
+    width: 20%;
+    display: flex;
+    align-items: right;
+    justify-content: space-between;
+    padding: 0 5px; /* Reducimos un poco el padding */
+}
+
+.login .links a {
+    color: #adacac;
+    text-decoration: none;
+    font-size: 0.9em; /* Reducimos el tamaño de fuente */
+}
+
+.ring {
+    position: relative;
+    width: 500px; /* Reducimos el tamaño del anillo */
+    height: 500px; /* Reducimos el tamaño del anillo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ring i {
+    position: absolute;
+    inset: 0;
+    border: 2px solid #35ffe7;
+    transition: 1.0s;
+}
+
+.ring i:nth-child(1) {
+    border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+    animation: animate 6s linear infinite;
+}
+
+.ring i:nth-child(2) {
+    border-radius: 41% 44% 56% 60% / 38% 62% 63% 37%;
+    animation: animate 4s linear infinite;
+}
+
+.ring i:nth-child(3) {
+    border-radius: 41% 44% 56% 59% / 38% 62% 63% 37%;
+    animation: animate2 12s linear infinite;
+}
+
+.ring:hover i {
+    border: 4px solid var(--clr);
+    filter: drop-shadow(0 0 20px var(--clr));
+}
+
+@keyframes animate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes animate2 {
+    0% {
+        transform: rotate(360deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+/* Стили для кнопки */
+button {
+    background-color: #81e4e7; /* Зеленый фон */
+    border: none; /* Без рамки */
+    color: rgb(0, 0, 0); /* Белый текст */
+    padding: 10px 20px; /* Отступы */
+    text-align: center; /* Центрирование текста */
+    text-decoration: none; /* Без подчеркивания */
+    display: inline-block; /* Встраиваемый блок */
+    font-size: 16px; /* Размер шрифта */
+    margin: 4px 2px; /* Отступы вокруг кнопки */
+    cursor: pointer; /* Указатель при наведении */
+    border-radius: 20px; /* Закругленные углы */
+    transition: background-color 0.3s, transform 0.3s; /* Плавный переход */
+}
+
+button:hover {
+    background-color: #66ffe8; /* Темнее при наведении */
+    transform: scale(1.02); /* Увеличение при наведении */
+}
+
+/* Центрирование кнопки */
+.inputBx {
+    display: flex; /* Используем flexbox */
+    justify-content: center; /* Центрируем по горизонтали */
+    margin-top: 15px; /* Отступ сверху */
+}
